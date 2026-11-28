@@ -746,6 +746,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4857552172657894794, guid: 66259e0309cca9647970d6a0be3043e6, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5662805624223971370, guid: 66259e0309cca9647970d6a0be3043e6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 925.9829
@@ -951,7 +955,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_TargetDisplay: 0
 --- !u!224 &2104533819
 RectTransform:
@@ -992,6 +996,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 961739753}
   - {fileID: 203844589}
-  - {fileID: 2104533819}
   - {fileID: 208792292}
   - {fileID: 1100049029}
+  - {fileID: 2104533819}

@@ -197,10 +197,11 @@ public class MinigameManager : MonoBehaviour
 
     IEnumerator ChangeMinigameSequence()
     {
+        minigameTimer.StopTimer();
         yield return new WaitForSeconds(3);
         //Close the curtains
         _animator.Play("EndRound");
-        minigameTimer.StopTimer();
+
         if(resultDidWin)
         {
             Debug.Log("Starting win sequence");
@@ -248,10 +249,26 @@ public class MinigameManager : MonoBehaviour
         //Play the transition to the scoring screen
         //Wait for finishing the scoring screen animations and similar
         Debug.Log("Waiting for scoring to finish");
+        StartCoroutine(RunScoringSequence());
         yield return new WaitUntil(() => finishedScoring == true); // Wait until the after score sequence is complete, animations and similar to finish from the minigame
         finishedScoring = false;
         Debug.Log("Scoring finished");
         yield return null;
+    }
+
+    IEnumerator RunScoringSequence()
+    {
+        //Set animation to scoring animation
+        UpdateScore();
+        yield return new WaitForSeconds(3);
+        Debug.Log("Yay Yay scoring done");
+        MinigameCMD.TriggerAfterScore();
+        //yield return new WaitUntil(()=> _animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1 && _animator.IsInTransition(0) == false);
+    }
+
+    private void UpdateScore()
+    {
+        GlobalInstance.AddScore();
     }
     private void WinMinigame()
     {
