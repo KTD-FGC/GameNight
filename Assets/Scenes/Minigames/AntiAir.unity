@@ -458,6 +458,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7747aaebdac55fb488c0d41ee3f72368, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  OnStartMinigame:
+    m_PersistentCalls:
+      m_Calls: []
+  OnAfterIntro:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPauseActivate:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPauseDeactivate:
+    m_PersistentCalls:
+      m_Calls: []
+  OnBeforeScore:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &1118020019
 Transform:
   m_ObjectHideFlags: 0
