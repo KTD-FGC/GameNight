@@ -150,7 +150,7 @@ public class PlayerController : MonoBehaviour
     {
         GlobalInstance.OnGameLose += HandleLose;
         GlobalInstance.OnGameWin += HandleLose;
-        MinigameManager.ActiveManager.StartMinigame += HandleMinigameStart;
+        //MinigameManager.ActiveManager.StartMinigame += HandleMinigameStart;
     }
 
     private void HandleMinigameStart()
