@@ -25,22 +25,7 @@ public class FinishHimEnemy : MonoBehaviour, IDamageable
         
     }
 
-    private void OnTriggerEnter(Collider other)
-    {
-        if (_enemyHealth > 0)
-        {
-                       Hitbox hitbox = other.GetComponent<Hitbox>();
-            if(hitbox != null)
-            {
-                ProcessHitbox(other.GetComponent<Hitbox>());
-            }
-        }
 
-        if (other.gameObject.layer == LayerMask.NameToLayer("Ground"))
-        {
-            _animator.SetTrigger("Land");
-        }
-    }
 
     public void ProcessHitbox(Hitbox hitbox)
     {
